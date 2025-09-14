@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 
-from pyre import Pyre
-from pyre import zhelper
+from pyre import Pyre, zhelper
 import zmq
 import uuid
 import json

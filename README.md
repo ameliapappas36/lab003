@@ -50,6 +50,14 @@ Now that you have user inputs ready, you’ll move to handling peer-to-peer comm
   ```python
   # Example
   def chat_task(ctx, pipe, n, group):  # function name is chat_task
+  def get_peer_node(username): #function name is get_peer_node
+  #username probably gets taken from previous input
+  def join_group(node, group): #function name is join_group
+  #group chat you get from get_group function
+  #this function does not return
+  def get_channel(node, group): #function name is get_channel
+  #similar to join_group but a different group
+  #returns a zhelper from our new import! not sure what it is
   ```
   2. List all parameters and what you think they are. Put "UNSURE" if you don't have a guess.
   ```shell
